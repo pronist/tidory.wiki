@@ -114,9 +114,9 @@ nav [##_blog_menu_##]
 
 ## 빌드
 
-우리가 만든 스킨을 이제 **사용자에게 배포**하거나 **자신의 블로그에 적용**하기 위해 [빌드 및 배포](/docs/deployment)를 하게 되면 다음과 같이 분리됩니다.
+우리가 만든 스킨을 이제 **사용자에게 배포**하거나 **자신의 블로그에 적용**하기 위해 [빌드 및 배포](https://github.com/pronist/tidory/wiki/Deployment)를 하게 되면 다음과 같이 분리됩니다.
 
->  스킨 옵션 등의 구현을 위해 코드가 분리되지 않길 원한다면 [fixed](/docs/api#fixed) 속성을 부여할 수 있습니다.
+>  스킨 옵션 등의 구현을 위해 코드가 분리되지 않길 원한다면 [fixed](https://github.com/pronist/tidory/wiki/API#fixed) 속성을 부여할 수 있습니다.
 
 ### skin.html
 
