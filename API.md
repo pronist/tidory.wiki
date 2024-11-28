@@ -35,20 +35,15 @@ style.
   #toc { ... }
 ```
 
-이 경우, 믹스인을 게시글 뿐만 아니라 공지사항이나 페이지에도 사용하게 된다면 템플릿은 여러 번 포함되고, 믹스인을 사용할 수록 템플릿에 정의된 스타일이 중복해서 포함됩니다. 이러한 것은 우리가 기대하는 동작이라고 볼 수 없습니다.
+이 경우, 믹스인을 게시글 뿐만 아니라 공지사항이나 글에도 사용하게 된다면 템플릿은 여러 번 포함되고, 믹스인을 사용할 수록 템플릿에 정의된 스타일이 중복해서 포함됩니다. 이러한 것은 우리가 기대하는 동작이라고 볼 수 없습니다.
 
 ```pug
-//- 공지사항
 s_notice_rep
   s_permalink_article_rep
     +permalink('permalink', 'notice')
-    
-//- 글 및 페이지
 s_article_rep
   s_permalink_article_rep
     +permalink('permalink', 'article')
-  s_page_rep
-    +permalink('page', 'article')
 ```
 
 이를 해결하기 위해서 `once` 속성을 부여하면 중복해서 포함되더라도 한 번만 포함됩니다. `once=<id>` 와 같이 사용할 수 있습니다. `id` 는 **태그가 아닌 프로젝트 단위로 고유**해야 합니다.
