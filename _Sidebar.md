@@ -1,6 +1,8 @@
-## The Basics
 - [Home](Home)
+
+## The Basics
 - [Getting Started](Getting-Started)
+- [Templates](Templates)
 - [Configuration](Configuration)
 - [Deployment](Deployment)
 
